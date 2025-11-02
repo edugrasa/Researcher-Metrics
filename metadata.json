@@ -1,0 +1,5 @@
+{
+  "name": "OpenAlex Researcher Analyzer",
+  "description": "An application to analyze researchers using the OpenAlex API. It retrieves publication metrics, work details, and journal quality data for a given list of researchers.",
+  "requestFramePermissions": []
+}
